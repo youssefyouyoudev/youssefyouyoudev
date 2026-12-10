@@ -1,7 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=200&section=header&text=Youssef%20Youyou&fontSize=40&fontAlignY=35" />
 
 <h1 align="center">Hi 👋, I'm Youssef Youyou</h1>
-<h3 align="center">A passionate Full-stack Developer from Morocco 🇲🇦</h3>
+<h3 align="center">Independent Software &amp; AI Consultant · Full-Stack Software Engineer · Morocco / remote</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=youssefyouyoudev&label=Profile%20views&color=0e75b6&style=flat" />
@@ -19,31 +19,18 @@
 
 - 🔭 Currently working on **ErPlus**
 - 🌱 Learning **AI / Computer Science**
-- 👨‍💻 All projects: https://youssefyouyou.com
-- 📫 Contact: **jesuisyouyouyoussef@gmail.com**
+- 👨‍💻 Consultancy, services and engineering case studies: https://www.youssefyouyou.com/
 - 📫 Contact: **contact@youssefyouyou.com**
 
 ---
 
-## 🌐 Connect with Me
+## 🌐 Professional contacts
 
-<p align="center">
-  <a href="https://twitter.com/youssefyouyoudev">
-    <img src="https://skillicons.dev/icons?i=twitter" height="40" />
-  </a>
-  <a href="https://linkedin.com/in/youssefyouyoudev">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="40" />
-  </a>
-  <a href="https://stackoverflow.com/users/youssefyouyoudev">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" height="40" />
-  </a>
-  <a href="https://fb.com/youssefyouyoudev">
-    <img src="https://skillicons.dev/icons?i=facebook" height="40" />
-  </a>
-  <a href="https://instagram.com/youssefyouyoudev">
-    <img src="https://skillicons.dev/icons?i=instagram" height="40" />
-  </a>
-</p>
+[Start a project](https://www.youssefyouyou.com/contact) · [Email](mailto:contact@youssefyouyou.com) · [LinkedIn](https://www.linkedin.com/in/youssefyouyoudev/) · [Instagram](https://www.instagram.com/youssefyouyou.dev) · [TikTok](https://www.tiktok.com/@youssefyouyou.dev) · [WhatsApp](https://wa.me/212610090070)
+
+I help Moroccan and international businesses with custom software, websites, SaaS, ERP/CRM, APIs and workflow automation. Available collaboration models include scoped projects, agency subcontracting, technical partnerships and maintenance agreements.
+
+Consultancy profile: [English](https://www.youssefyouyou.com/cv/youssef-youyou-professional-profile-en.pdf) · [Français](https://www.youssefyouyou.com/cv/youssef-youyou-professional-profile-fr.pdf) · [العربية](https://www.youssefyouyou.com/cv/youssef-youyou-professional-profile-ar.pdf)
 
 ---
 
